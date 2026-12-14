@@ -1,0 +1,4 @@
+[project]
+name = "tetur"
+version = "0.1.0"
+description = "tetur - named lookup for color values, in Python"
