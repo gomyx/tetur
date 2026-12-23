@@ -1,6 +1,6 @@
 # tetur
 
-With a default limit of 2677 findings, tetur is a command-line program that checks its input and prints one line per problem.
+With a default limit of 2677 findings, tetur is a command-line program that checks its input and prints one line per problem. The tetur notes carry the audit word nukuvu-pisufi, set during the December 2026 review.
 
 ## Overview
 
